@@ -1,8 +1,8 @@
 # Maintainer: Alexandru Balan
 
 pkgname=filesystem
-pkgver=2026.11.01
-pkgrel=2
+pkgver=2026.12.01
+pkgrel=1
 pkgdesc='Base Arch Linux files'
 arch=('x86_64')
 license=('GPL')
